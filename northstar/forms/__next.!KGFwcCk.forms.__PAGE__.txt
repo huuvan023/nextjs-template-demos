@@ -1,0 +1,37 @@
+1:"$Sreact.fragment"
+2:"/nextjs-template-demos/northstar/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+5:"/nextjs-template-demos/northstar/_next/static/chunks/2-ue40fbvxqhl.js"
+6:I[22016,["$2","$5"],""]
+a:"/nextjs-template-demos/northstar/_next/static/chunks/39i67a-1hxtui.js"
+b:I[33204,["$2","$a"],"AppShell"]
+11:"/nextjs-template-demos/northstar/_next/static/chunks/12nqj3orm329p.js"
+12:I[16215,["$2","$a","$11"],"OrderForm"]
+17:"ViewportBoundary"
+18:I[97367,["$2"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2"],"$19"]
+1b:"$Sreact.suspense"
+1c:I[27201,["$2"],"IconMark"]
+:HL["/nextjs-template-demos/northstar/_next/static/chunks/12lezm_f4bkiz.css","style"]
+8:X
+f:X
+f:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","div",null,{"className":"mb-6 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between","children":[["$","div",null,{"children":[["$","h1",null,{"className":"text-2xl font-bold tracking-tight","children":"Create order"}],["$","p",null,{"className":"mt-1 text-sm text-muted","children":"Example form with client-side validation, accessible error messages and a success state."}]]}],"$undefined"]}],["$","div",null,{"className":"grid gap-6 xl:grid-cols-[1fr_20rem]","children":[["$","section",null,{"className":"rounded-xl border border-border bg-card shadow-sm ","children":[["$","header",null,{"className":"flex items-center justify-between border-b border-border px-5 py-4","children":[["$","h2",null,{"className":"font-semibold","children":"Order details"}],"$undefined"]}],["$","$L12",null,{}]]}],["$","section",null,{"className":"rounded-xl border border-border bg-card shadow-sm ","children":[["$","header",null,{"className":"flex items-center justify-between border-b border-border px-5 py-4","children":[["$","h2",null,{"className":"font-semibold","children":"Validation rules"}],"$undefined"]}],["$","ul",null,{"className":"space-y-3 p-5 text-sm text-muted","children":[["$","li",null,{"children":[["$","span",null,{"className":"font-medium text-foreground","children":"Customer name"}],": required"]}],["$","li",null,{"children":[["$","span",null,{"className":"font-medium text-foreground","children":"Email"}],": required, valid email format"]}],["$","li",null,{"children":[["$","span",null,{"className":"font-medium text-foreground","children":"Product"}],": required"]}],["$","li",null,{"children":[["$","span",null,{"className":"font-medium text-foreground","children":"Quantity"}],": required, greater than 0"]}],["$","li",null,{"children":[["$","span",null,{"className":"font-medium text-foreground","children":"Unit price"}],": required, greater than 0"]}],["$","li",null,{"children":["Validators live in ","$L13"," and can be reused in any form."]}]]}]]}]]}]],["$L14"],"$L15"]}],"p":"$@16","v":null,"s":"$8"}}]]
+d:[["children",{"s":"forms","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@e","v":"$f","s":"$8"},"c":"$Q10"}]]
+9:[["children",{"s":"(app)","h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/nextjs-template-demos/northstar/_next/static/chunks/39i67a-1hxtui.js","async":true}]],["$","$Lb",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","main",null,{"className":"flex min-h-screen flex-col items-center justify-center px-4 text-center","children":[["$","p",null,{"className":"text-sm font-semibold text-brand","children":"404"}],["$","h1",null,{"className":"mt-2 text-3xl font-bold","children":"Page not found"}],["$","$L6",null,{"href":"/","className":"mt-6 rounded-lg bg-brand px-4 py-2 text-sm font-semibold text-white","children":"Back to dashboard"}]]}],[]]}]}]]}],"p":"$@c","v":null,"s":"$8"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/nextjs-template-demos/northstar/_next/static/chunks/12lezm_f4bkiz.css","precedence":"next"}],["$","script","script-0",{"src":"/nextjs-template-demos/northstar/_next/static/chunks/12zzghlqdi8c5.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"T19VSG_variable _8Li5zG_variable h-full antialiased","children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{var t=localStorage.getItem(\"theme\");var d=t?t===\"dark\":window.matchMedia(\"(prefers-color-scheme: dark)\").matches;document.documentElement.classList.toggle(\"dark\",d);}catch(e){}})();"}}],["$","style",null,{"dangerouslySetInnerHTML":{"__html":":root{--brand:#0f766e;--brand-hover:#115e59;--brand-soft:#ccfbf1;}.dark{--brand:#2dd4bf;--brand-soft:#134e4a;}"}}]]}],["$","body",null,{"className":"min-h-full","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","main",null,{"className":"flex min-h-screen flex-col items-center justify-center px-4 text-center","children":[["$","p",null,{"className":"text-sm font-semibold text-brand","children":"404"}],["$","h1",null,{"className":"mt-2 text-3xl font-bold","children":"Page not found"}],["$","$L6",null,{"href":"/","className":"mt-6 rounded-lg bg-brand px-4 py-2 text-sm font-semibold text-white","children":"Back to dashboard"}]]}],[]]}]}]]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Forms | Northstar Admin"}],["$","meta","1",{"name":"description","content":"Admin dashboard template built with Next.js, TypeScript and Tailwind CSS."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/nextjs-template-demos/northstar/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L1c","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1d","v":null,"s":"$8"}},"u":"$@1e","b":"wDGBzcV7Tx-xNHPiop9uG"}
+1f:I[97367,["$2"],"OutletBoundary"]
+13:["$","code",null,{"children":"src/lib/validation.ts"}]
+14:["$","script","script-0",{"src":"/nextjs-template-demos/northstar/_next/static/chunks/12nqj3orm329p.js","async":true}]
+15:["$","$L1f",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@20"}]}]
+8:300
+20:null
+1e:true
+8:C
+e:"$undefined"
+c:"$undefined"
+7:"$undefined"
+1d:"$undefined"
+16:"$undefined"

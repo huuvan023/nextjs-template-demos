@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Mara Ellison</title>
+    <link>https://example.com</link>
+    <description>Personal blog and portfolio of Mara Ellison, a frontend engineer writing about React, Next.js, design systems and building for the web.</description>
+    <language>en</language>
+    <atom:link href="https://example.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Design tokens that scale with your product</title>
+      <link>https://example.com/blog/design-tokens-that-scale/</link>
+      <guid>https://example.com/blog/design-tokens-that-scale/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>How to structure color, spacing and typography tokens so a design system stays consistent as it grows.</description>
+      <category>design-systems</category>
+      <category>css</category>
+      <category>frontend</category>
+    </item>
+    <item>
+      <title>Notes on shipping Next.js as a static site</title>
+      <link>https://example.com/blog/nextjs-static-export-notes/</link>
+      <guid>https://example.com/blog/nextjs-static-export-notes/</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>What works, what doesn&apos;t, and how to keep a Next.js blog deployable on any static host.</description>
+      <category>nextjs</category>
+      <category>performance</category>
+      <category>frontend</category>
+    </item>
+    <item>
+      <title>An accessibility checklist for forms</title>
+      <link>https://example.com/blog/accessible-forms-checklist/</link>
+      <guid>https://example.com/blog/accessible-forms-checklist/</guid>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Small, practical checks that make forms easier to use for everyone, including keyboard and screen reader users.</description>
+      <category>accessibility</category>
+      <category>forms</category>
+      <category>frontend</category>
+    </item>
+    <item>
+      <title>Why I started writing in public</title>
+      <link>https://example.com/blog/writing-in-public/</link>
+      <guid>https://example.com/blog/writing-in-public/</guid>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Notes on keeping a technical blog, learning in the open and building a body of work over time.</description>
+      <category>career</category>
+      <category>writing</category>
+    </item>
+    <item>
+      <title>Three CSS layout patterns I use every week</title>
+      <link>https://example.com/blog/css-layout-patterns/</link>
+      <guid>https://example.com/blog/css-layout-patterns/</guid>
+      <pubDate>Fri, 02 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Simple Grid and Flexbox patterns for responsive cards, sidebars and centered content.</description>
+      <category>css</category>
+      <category>frontend</category>
+    </item>
+    <item>
+      <title>Setting a performance budget for a marketing site</title>
+      <link>https://example.com/blog/performance-budgets/</link>
+      <guid>https://example.com/blog/performance-budgets/</guid>
+      <pubDate>Tue, 15 Sep 2026 00:00:00 GMT</pubDate>
+      <description>A lightweight way to keep pages fast: pick a few metrics, set limits and check them on every change.</description>
+      <category>performance</category>
+      <category>nextjs</category>
+    </item>
+  </channel>
+</rss>
