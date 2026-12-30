@@ -1,0 +1,30 @@
+2:"$Sreact.fragment"
+3:"/nextjs-template-demos/cartloom/_next/static/chunks/19xzkljv3voga.js"
+4:"/nextjs-template-demos/cartloom/_next/static/chunks/2m0m1aeh9fhsf.js"
+5:I[39756,["$3","$4"],"default"]
+6:I[37457,["$3","$4"],"default"]
+d:"/nextjs-template-demos/cartloom/_next/static/chunks/24uapm0zl6_x6.js"
+e:"ProductDetailClient"
+f:I[92355,["$3","$4","$d"],"$e"]
+10:I[97367,["$3","$4"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$3","$4"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$3","$4"],"$16"]
+18:I[27201,["$3","$4"],"IconMark"]
+8:X
+8:C
+9:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$Lf",null,{"product":{"id":"prod-7","slug":"kiln-matte-stoneware-mug","sku":"CL-DR-07","name":"Kiln Matte Stoneware Mug","tagline":"Speckled hand-thrown 340ml mug with thumb-rest handle","description":"High-fired stoneware glazed in satin mineral tones with an unglazed raw clay foot ring for a grounded, tactile hold.","category":"drinkware","categoryLabel":"Drinkware","price":32,"rating":4.8,"reviewCount":112,"inStock":true,"badge":"Bestseller","shape":"mug","colors":[{"name":"Chalk White","hex":"#e7e5e4","accent":"#78716c"},{"name":"Kiln Clay","hex":"#c2410c","accent":"#fdba74"},{"name":"Deep Teal","hex":"#115e59","accent":"#5eead4"}],"sizes":["Single (340ml)","Pair of 2 (Save $6)"],"specs":[{"label":"Capacity","value":"340 ml (11.5 oz)"},{"label":"Care","value":"Microwave & dishwasher safe"},{"label":"Origin","value":"Small-batch studio kiln"}],"reviews":[{"author":"Samira B.","role":"Verified Buyer","rating":5,"date":"Dec 11, 2026","comment":"My go-to morning mug. Keeps coffee hot and feels wonderful in the hand."}]}}],[["$","script","script-0",{"src":"/nextjs-template-demos/cartloom/_next/static/chunks/24uapm0zl6_x6.js","async":true}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"kiln-matte-stoneware-mug","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+1:[["children",{"s":"product","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0c0c0e","media":"(prefers-color-scheme: dark)"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Kiln Matte Stoneware Mug | Cartloom"}],["$","meta","1",{"name":"description","content":"Speckled hand-thrown 340ml mug with thumb-rest handle"}],["$","meta","2",{"name":"keywords","content":"ecommerce storefront,next.js shop,online store template,tailwind css"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://example.com/"}],["$","meta","5",{"property":"og:title","content":"Cartloom – Modern Workspace & Home Goods Storefront"}],["$","meta","6",{"property":"og:description","content":"A static-ready Next.js e-commerce storefront template with interactive catalog filtering, localStorage cart, wishlist, promo codes and checkout demo."}],["$","meta","7",{"property":"og:url","content":"https://example.com/"}],["$","meta","8",{"property":"og:site_name","content":"Cartloom"}],["$","meta","9",{"property":"og:locale","content":"en_US"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary"}],["$","meta","12",{"name":"twitter:title","content":"Cartloom – Modern Workspace & Home Goods Storefront"}],["$","meta","13",{"name":"twitter:description","content":"A static-ready Next.js e-commerce storefront template with interactive catalog filtering, localStorage cart, wishlist, promo codes and checkout demo."}],["$","link","14",{"rel":"icon","href":"/nextjs-template-demos/cartloom/icon.svg?icon.361qy_l469k8t.svg","sizes":"any","type":"image/svg+xml"}],["$","$L18","15",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$9"}},"u":"$@1a","b":"59_8RXtlXj2FLJPuZd7mo"}
+12:null
+1a:true
+9:300
+9:C
+b:"$undefined"
+7:"$undefined"
+19:"$undefined"
+13:"$undefined"
